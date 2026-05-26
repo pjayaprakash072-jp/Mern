@@ -1,0 +1,61 @@
+// 1. border
+ border is the space between margin and paddign
+ Attributes
+ 1. border-style : double , solid , dotted , dashed.
+ 2. border-weight(thick ness of the border) : 
+ 3. border-color: 
+ 4. border-radius:
+ 5. border-top : width , style , color 
+ 6. border-right : width , style , color
+ 7. border-bottom: width  ,style , color
+ 8. border-left: width , style , color
+ 9. border-top-left-radius
+ 10. border-bottom-left-radius
+ 11. border-top-right-radius
+ 12. border-bottom-left-radius
+ 13. border-radius: 
+
+
+ // display :- it will be applied to only parent tag
+ Values:
+ 1. block
+ 2. none
+ 3. flex
+ 4. inline-flex
+ 5. grid
+ 6. inline
+ 7. inline-block
+
+ // flex properties ( flex is use in responsiveness of device )
+    -> flex properties are used to align items in directions
+    -> with the help of flex properties we can build responsive web applications
+    should there in parent tag.
+    1. display : flex;
+    2. align-items
+    3. justify-content
+    4. flex-direction
+    5. flex-wrap
+    should we use in child tags
+    6. flex-gorw
+    7. flex-shrink
+    8. flex
+
+
+    // search for backdrop-filter
+    // search for background-size:cover
+
+    // grid properties
+    __________________
+    1. display :grid
+    2. row-gap
+    3. column-gap
+    4. gap
+    5. grid-template-columns
+    6. grid-template-rows
+    7. grid-template
+    
+
+    8. grid-row-start
+    9. grid-row-end
+    10. gird-column-start
+    11. grid-column-end
